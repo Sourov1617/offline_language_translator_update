@@ -1,0 +1,46 @@
+# Core ML/AI Dependencies
+torch>=2.0.0
+transformers>=4.30.0
+onnxruntime>=1.15.0
+sentencepiece>=0.1.99
+
+# ASR Dependencies
+faster-whisper>=0.9.0
+openai-whisper>=20231117
+
+# Language Detection (using alternative to fasttext)
+langdetect>=1.0.9
+polyglot>=16.7.4
+
+# Translation Dependencies
+sacremoses>=0.0.53
+
+# TTS Dependencies - optimized for performance
+gTTS>=2.3.0
+pyttsx3>=2.90
+pygame>=2.5.0  # For optimized audio playback
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pyaudio>=0.2.11
+scipy>=1.10.0
+# webrtcvad>=2.0.10  # Requires compilation, using alternatives
+
+# Interactive System Dependencies
+keyboard>=1.13.0
+
+# Mobile/Cross-platform Support
+onnx>=1.14.0
+# tensorflow-lite>=2.13.0  # Alternative implementations
+
+# Utilities
+numpy>=1.21.0
+protobuf>=3.20.0
+tqdm>=4.65.0
+requests>=2.31.0
+
+# Optional: Development and Testing
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
